@@ -1,0 +1,12 @@
+bin/
+obj/
+node_modules/
+dist/
+*.tsbuildinfo
+*.db
+*.db-shm
+*.db-wal
+.keys/
+.env
+.env*.local
+.DS_Store
